@@ -695,3 +695,109 @@ nav a:hover::after {
         padding: 12px 20px;
     }
 }
+
+/* SUBTLE CONFESSION SECTION */
+
+.confession-section {
+    padding: 110px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.confession-content {
+    max-width: 750px;
+    padding: 45px 30px;
+    border-radius: 20px;
+
+    background: rgba(0, 25, 55, 0.35);
+    border: 1px solid rgba(0, 217, 255, 0.15);
+
+    backdrop-filter: blur(10px);
+
+    animation: confessionFade 2s ease forwards;
+}
+
+.confession-label {
+    color: #00d9ff;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.confession-content h2 {
+    color: #00d9ff;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.confession-line {
+    width: 65px;
+    height: 2px;
+    background: #00d9ff;
+    margin: 25px auto;
+}
+
+.confession-intro {
+    color: white;
+    font-size: 21px;
+    font-style: italic;
+}
+
+.confession-message {
+    color: #d0dce9;
+    font-size: 16px;
+    line-height: 2;
+    margin: 25px auto;
+}
+
+.confession-ending {
+    color: #00d9ff;
+    font-size: 19px;
+    font-style: italic;
+    margin-top: 35px;
+}
+
+.confession-signature {
+    display: block;
+    color: #8fa9bd;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* FADE EFFECT */
+
+@keyframes confessionFade {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .confession-section {
+        padding: 65px 15px;
+    }
+
+    .confession-content {
+        padding: 35px 20px;
+    }
+
+    .confession-content h2 {
+        font-size: 24px;
+    }
+
+    .confession-message {
+        font-size: 14px;
+    }
+}
